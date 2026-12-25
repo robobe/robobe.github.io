@@ -9,7 +9,7 @@ def _frontmatter_and_intro(path):
     title = path.stem.replace("_", " ").replace("-", " ").title()
     description = ""
     body = text
-    if text.startswith("---\n"):
+    if text.startswith("---\n") and text.count("---\n") >= 2:
         _, metadata, body = text.split("---\n", 2)
         for line in metadata.splitlines():
             if line.startswith("title:"):
@@ -52,7 +52,7 @@ def define_env(env):
         current = pathlib.Path(env.page.file.src_path)
         posts = []
         for relative_path, timestamp in _latest_doc_times(docs_dir).items():
-            if relative_path == current or relative_path.name == "index.md":
+            if relative_path == current:
                 continue
             path = docs_dir / relative_path
             if not path.is_file():
