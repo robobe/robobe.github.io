@@ -40,6 +40,11 @@ tags:
                 <p>FPV</p>
             </a>
     </div>
+    <div class="grid-item">
+        <a href="guides/">
+                <p>Guides</p>
+            </a>
+    </div>
 </div>    
 
 ---
