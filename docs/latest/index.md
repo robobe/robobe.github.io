@@ -1,6 +1,6 @@
 ---
 title: Latest posts
-description: The ten most recently changed documentation pages.
+description: Documentation pages updated in the last 30 days, with update dates.
 tags:
     - latest
     - index
@@ -8,6 +8,6 @@ tags:
 
 # Latest posts
 
-The list below is generated from the latest Git commit that changed each documentation page.
+Pages updated in the last 30 days, ordered by update date.
 
 {{ latest_posts(10) }}

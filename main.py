@@ -2,6 +2,7 @@ import os
 import pathlib
 import re
 import subprocess
+from datetime import datetime, timedelta, timezone
 
 
 def _frontmatter_and_intro(path):
@@ -50,16 +51,18 @@ def define_env(env):
     def latest_posts(limit=10):
         docs_dir = pathlib.Path(env.conf["docs_dir"])
         current = pathlib.Path(env.page.file.src_path)
+        cutoff = datetime.now(timezone.utc) - timedelta(days=30)
         posts = []
         for relative_path, timestamp in _latest_doc_times(docs_dir).items():
-            if relative_path == current:
+            updated = datetime.fromtimestamp(timestamp, timezone.utc)
+            if relative_path == current or updated < cutoff:
                 continue
             path = docs_dir / relative_path
             if not path.is_file():
                 continue
             title, description = _frontmatter_and_intro(path)
             url = "/" + relative_path.with_suffix("").as_posix().removesuffix("/index") + "/"
-            posts.append((timestamp, f"- [{title}]({url}) - {description}"))
+            posts.append((timestamp, f"- [{title}]({url}) — {updated:%Y-%m-%d} — {description}"))
         return "\n".join(item[1] for item in sorted(posts, reverse=True)[:int(limit)])
 
     @env.macro
