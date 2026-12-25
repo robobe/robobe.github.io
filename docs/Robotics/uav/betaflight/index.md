@@ -20,6 +20,11 @@ tags:
         </a>
     </div>
     <div class="grid-item">
+        <a href="mavlink/">
+        <p>Build Betaflight with MAVLink</p>
+        </a>
+    </div>
+    <div class="grid-item">
         <a href="hardware">
         <p>hardware</p>
         </a>
