@@ -14,7 +14,7 @@ tags:
 Run ARM docker architecture on x64 machine
 
 ### Prerequisite
-Config and install QEMU to use with docker [check](https://robobe.github.io/new_blog/DevOps/docker/docker_build_arm/)
+Config and install QEMU to use with docker [check](https://robobe.github.io/DevOps/docker/docker_build_arm/)
 
 ### Build ROS ARM docker
 Use Prebuild image from docker hub as base

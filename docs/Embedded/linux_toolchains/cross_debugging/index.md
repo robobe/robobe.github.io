@@ -29,7 +29,7 @@ By the end, you will be able to:
 - attach `gdbserver` to an already-running application
 
 The complete example is available in the
-[`code` directory](https://github.com/robobe/new_blog/tree/master/docs/Embedded/linux_toolchains/cross_debugging/code).
+[`code` directory](https://github.com/robobe/robobe.github.io/tree/master/docs/Embedded/linux_toolchains/cross_debugging/code).
 
 ## How remote debugging works
 

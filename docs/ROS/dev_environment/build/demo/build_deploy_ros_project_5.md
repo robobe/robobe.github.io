@@ -33,7 +33,7 @@ Download toolchain from [jetpack 6.2](https://developer.nvidia.com/embedded/jets
 
 
 ## Build rootfs
-[Build rootfs using Debootstrap](https://robobe.github.io/new_blog/DevOps/tools/devops_debootstrap/?h=cross#set-cross-compiler-paths)
+[Build rootfs using Debootstrap](https://robobe.github.io/DevOps/tools/devops_debootstrap/?h=cross#set-cross-compiler-paths)
 
 ---
 
