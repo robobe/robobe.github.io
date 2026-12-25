@@ -29,7 +29,7 @@ tags:
                 <p>Mavlink</p>
             </a>
     </div>
-    <div class="grid-item">
+    <!-- <div class="grid-item">
         <a href="openhd">
             <img src="images/openhd.png"  width="150" height="150"/>
                 <p>OpenHD</p>
@@ -39,7 +39,7 @@ tags:
         <a href="fpv">
                 <p>FPV</p>
             </a>
-    </div>
+    </div> -->
     <div class="grid-item">
         <a href="guides/">
                 <p>Guides</p>
